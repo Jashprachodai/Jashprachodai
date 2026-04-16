@@ -42,7 +42,6 @@ I am a Computer Science graduate with a focus on **AI and Machine Learning**, I 
 
 ### 📊 My GitHub Stats
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jashprachodai&show_icons=true&theme=dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jashprachodai&layout=compact&theme=dark)
 
 ---
